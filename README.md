@@ -28,3 +28,4 @@ Cadastrar alunos, calcular médias e exibir automaticamente a situação acadêm
 
 **Link do projeto:**
 
+https://sistema-medias-escolares.vercel.app/
