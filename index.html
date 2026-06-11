@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<!--
+    Diz ao navegador que estamos usando HTML5
+-->
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Permite acentos e caracteres especiais -->
+    <meta charset="UTF-8">
+
+    <!-- Faz o site funcionar bem em celular -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nome que aparece na aba do navegador -->
+    <title>Sistema de Médias</title>
+
+    <!-- Conecta o HTML ao arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--
+        Container principal.
+        Tudo ficará dentro dele.
+    -->
+    <div class="container">
+
+        <h1>Sistema de Médias Escolares</h1>
+
+        <!-- Campo para nome -->
+        <input
+            type="text"
+            id="nome"
+            placeholder="Nome do aluno">
+
+        <!-- Campo para nota 1 -->
+        <input
+            type="number"
+            id="nota1"
+            placeholder="Primeira nota">
+
+        <!-- Campo para nota 2 -->
+        <input
+            type="number"
+            id="nota2"
+            placeholder="Segunda nota">
+
+        <!--
+            Quando clicar nesse botão,
+            a função adicionarAluno() será executada
+        -->
+        <button onclick="adicionarAluno()">
+            Adicionar Aluno
+        </button>
+
+        <!--
+            Botão que apaga toda a lista
+        -->
+        <button onclick="limparLista()" class="btn-limpar">
+            Limpar Lista
+        </button>
+
+        <!--
+            Aqui os alunos serão adicionados
+            pelo JavaScript
+        -->
+        <div id="listaAlunos">
+
+        </div>
+
+    </div>
+
+    <!-- Liga o HTML ao JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

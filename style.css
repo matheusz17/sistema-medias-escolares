@@ -1,0 +1,188 @@
+/*
+    Remove margens automáticas
+    que o navegador coloca
+*/
+*{
+    margin:0;
+    padding:0;
+
+    /*
+        Faz largura e altura ficarem
+        mais fáceis de controlar
+    */
+    box-sizing:border-box;
+}
+
+/*
+    Configura o corpo da página
+*/
+body{
+
+    /*
+        Fonte do sistema
+    */
+    font-family:Arial, sans-serif;
+
+    /*
+        Fundo em degradê
+    */
+    background:linear-gradient(
+        135deg,
+        #aad49f,
+        #034238
+    );
+
+    /*
+        Altura total da tela
+    */
+    min-height:100vh;
+
+    /*
+        Centraliza conteúdo
+    */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+/*
+    Caixa branca principal
+*/
+.container{
+
+    background:rgb(255, 255, 255);
+
+    width:100%;
+    max-width:700px;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    color:#333;
+}
+
+/*
+    Campos de texto
+*/
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+}
+
+/*
+    Botões
+*/
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:5px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:16px;
+}
+
+/*
+    Botão adicionar
+*/
+button{
+
+    background:#2563eb;
+}
+
+/*
+    Quando o mouse passa por cima
+*/
+button:hover{
+
+    opacity:0.9;
+}
+
+/*
+    Botão limpar
+*/
+.btn-limpar{
+
+    background:#dc2626;
+
+    margin-bottom:20px;
+}
+
+/*
+    Área dos alunos
+*/
+#listaAlunos{
+
+    margin-top:20px;
+}
+
+/*
+    Cartão de cada aluno
+*/
+.aluno{
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    border-radius:10px;
+
+    color:white;
+
+    font-weight:bold;
+}
+
+/*
+    Verde = aprovado
+*/
+.aprovado{
+
+    background:#16a34a;
+}
+
+/*
+    Amarelo = recuperação
+*/
+.recuperacao{
+
+    background:#eab308;
+
+    color:black;
+}
+
+/*
+    Vermelho = reprovado
+*/
+.reprovado{
+
+    background:#dc2626;
+}
